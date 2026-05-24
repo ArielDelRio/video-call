@@ -1,10 +1,15 @@
 # Video Call Component
 
-## Preview
+## Previews
 
-![Video Call Demo](assets/preview-video-call.gif)
+These previews are recorded from a demo host app; UI labels shown belong to that demo environment.
 
-Preview: `assets/preview-video-call.gif`
+<details open>
+	<summary><strong>Video call session (host & participants)</strong></summary>
+	<p>
+		<img src="assets/preview-video-call.gif" width="900" style="max-width: 100%; height: auto;" alt="Video call session preview" />
+	</p>
+</details>
 
 ## Overview
 

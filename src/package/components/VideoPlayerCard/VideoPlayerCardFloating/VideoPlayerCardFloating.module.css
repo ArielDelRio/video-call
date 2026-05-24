@@ -1,0 +1,14 @@
+.floatingTileActive {
+  width: 15dvw;
+  max-width: 300px;
+  min-width: 160px;
+}
+
+@media (max-width: 600px) {
+  .floatingTileActive {
+    width: 45dvw;
+    height: 25dvh;
+    min-width: 160px;
+    min-height: 120px;
+  }
+}

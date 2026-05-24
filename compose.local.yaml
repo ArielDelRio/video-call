@@ -1,0 +1,15 @@
+services:
+  video-call:
+    container_name: "video-call"
+    build:
+      target: dev
+      args:
+        - PORT=${PORT}
+    env_file:
+      - .env
+    volumes:
+      - .:/usr/src/app
+      - /usr/src/app/node_modules
+    ports:
+      - "${PORT}:${PORT}"
+    command: npm run dev

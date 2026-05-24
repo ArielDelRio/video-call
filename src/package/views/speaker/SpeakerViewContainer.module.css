@@ -1,0 +1,59 @@
+video-player-container.speakerViewContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+}
+
+.activeSpeakerVideoPlayerCard {
+  flex: 0 0 60% !important;
+  max-width: 60% !important;
+  width: 100% !important;
+}
+
+.speakerVideoRowContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  box-sizing: border-box;
+  margin-top: 12px;
+}
+
+.speakerVideoPlayerCard {
+  flex: 0 0 20%;
+  max-width: 20%;
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  video-player-container.speakerViewContainer {
+    padding: 0;
+    height: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .activeSpeakerVideoPlayerCard {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+  }
+
+  .speakerVideoRowContainer {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    justify-content: center;
+    width: 100%;
+    scroll-snap-type: x mandatory;
+  }
+
+  .speakerVideoPlayerCard {
+    min-width: 200px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+  }
+}

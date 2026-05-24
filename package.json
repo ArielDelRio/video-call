@@ -1,0 +1,101 @@
+{
+  "name": "@arieldrio/video-call",
+  "version": "1.0.22",
+  "type": "module",
+  "description": "Zoom Video SDK-powered React video call component.",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArielDelRio/video-call.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ArielDelRio/video-call/issues"
+  },
+  "homepage": "https://github.com/ArielDelRio/video-call#readme",
+  "main": "./dist/index.es.js",
+  "module": "./dist/index.es.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.es.js",
+      "default": "./dist/index.es.js"
+    },
+    "./plugins/transfer_files": {
+      "types": "./dist/plugins/transfer_files/index.d.ts",
+      "import": "./dist/plugins/transfer_files/index.es.js",
+      "default": "./dist/plugins/transfer_files/index.es.js"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "typesVersions": {
+    "*": {
+      "*": [
+        "./dist/index.d.ts"
+      ],
+      "plugins/transfer_files": [
+        "./dist/plugins/transfer_files/index.d.ts"
+      ],
+      "plugins/transfer_files/*": [
+        "./dist/plugins/transfer_files/*.d.ts"
+      ]
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "scripts": {
+    "start": "npm run build && vite preview",
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:app": "vite build",
+    "build:package": "vite build --config vite.config.package.ts --mode package",
+    "prepublishOnly": "npm run build:package",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "debug": "vite --debug",
+    "release:patch": "npm version patch",
+    "release:minor": "npm version minor",
+    "release:major": "npm version major"
+  },
+  "peerDependencies": {
+    "@emotion/react": "^11.11.4",
+    "@emotion/styled": "^11.11.5",
+    "@mui/icons-material": "^5.15.14 || ^6.2.0",
+    "@mui/material": "^5.15.15 || ^6.2.0",
+    "@mui/system": "^5.15.15 || ^6.2.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.6",
+    "@types/react": "^18.2.25",
+    "@types/react-dom": "^18.2.25",
+    "@typescript-eslint/eslint-plugin": "^7.0.2",
+    "@typescript-eslint/parser": "^7.0.2",
+    "@vitejs/plugin-react": "^4.2.1",
+    "eslint": "^8.56.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.5",
+    "gh-pages": "^6.1.1",
+    "react-draggable": "^4.5.0",
+    "terser": "^5.31.0",
+    "typescript": "^5.2.2",
+    "vite": "^5.1.4",
+    "vite-plugin-dts": "^3.8.1"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.11.0"
+  },
+  "volta": {
+    "node": "20.19.0"
+  },
+  "dependencies": {
+    "@types/w3c-image-capture": "^1.0.11",
+    "@zoom/videosdk": "^2.2.0"
+  }
+}

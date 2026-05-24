@@ -1,0 +1,23 @@
+.videoPlayerCardContainer {
+  flex: 1 1 calc(40% - 16px);
+  max-width: calc(40% - 16px);
+  min-width: 320px;
+  overflow: hidden;
+  box-sizing: border-box;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: box-shadow 0.3s ease, background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+@media (max-width: 600px) {
+  .videoPlayerCardContainer {
+    flex: none;
+    min-width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+  }
+}

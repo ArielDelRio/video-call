@@ -1,0 +1,17 @@
+video-player-container.fullScreenVideoPlayerContainer {
+  display: flex !important;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  max-width: none;
+  max-height: none;
+  align-items: center;
+}
+
+.fullScreenVideoPlayerCard {
+  flex: 0 0 100%;
+  max-width: 100%;
+  width: 100%;
+  border-radius: 0;
+}

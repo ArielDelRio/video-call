@@ -1,0 +1,22 @@
+.videoPlayerContainer {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 16px;
+  box-sizing: border-box;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+  .videoPlayerContainer {
+    height: 100%;
+    flex-direction: column;
+    overflow-y: auto;
+    align-items: center;
+    flex-wrap: nowrap;
+  }
+}

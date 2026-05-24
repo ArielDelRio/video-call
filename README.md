@@ -2,7 +2,9 @@
 
 ## Preview
 
-Previews will be added to `assets/` as GIFs (recorded from a demo host app).
+![Video Call Demo](assets/preview-video-call.gif)
+
+Preview: `assets/preview-video-call.gif`
 
 ## Overview
 
